@@ -1320,6 +1320,8 @@
 {"type":"Feature","properties":{"id":1668,"segments":"2053","start":"Pra Claud","stop":"Pointe des Grands Becs","adiff":null,"sdd":null,"wildlife":null,"sri":null},"geometry":null},
 {"type":"Feature","properties":{"id":1669,"segments":"399,2056","start":"Bardonecchia","stop":"Col du Vallon Froid","adiff":null,"sdd":null,"wildlife":null,"sri":null},"geometry":null},
 {"type":"Feature","properties":{"id":1670,"segments":"400,2058,2061,2062","start":"Deveys","stop":"Pointe Sommeiler/ Punta Sommeiler","adiff":null,"sdd":null,"wildlife":null,"sri":null},"geometry":null},
-{"type":"Feature","properties":{"id":1671,"segments":"400,2058,2060,2059,2054","start":"Deveys","stop":"Truc Peyron","adiff":null,"sdd":null,"wildlife":null,"sri":null},"geometry":null}
+{"type":"Feature","properties":{"id":1671,"segments":"400,2058,2060,2059,2054","start":"Deveys","stop":"Truc Peyron","adiff":null,"sdd":null,"wildlife":null,"sri":null},"geometry":null},
+{"type":"Feature","properties":{"id":1672,"segments":"2063","start":"Bardonecchia","stop":"Punta Melmise","adiff":null,"sdd":null,"wildlife":null,"sri":null},"geometry":null},
+{"type":"Feature","properties":{"id":1673,"segments":"2064","start":"Bar Cenisio","stop":"Mont Giusalet","adiff":null,"sdd":null,"wildlife":null,"sri":null},"geometry":null}
 ]
 }
